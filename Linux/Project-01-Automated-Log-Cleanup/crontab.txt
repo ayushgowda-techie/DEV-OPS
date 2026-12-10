@@ -1,0 +1,1 @@
+0 0 * * * /root/bin/cleanup.sh >> /var/log/escbash-app/cleanup.log 2>&1
